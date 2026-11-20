@@ -14,9 +14,6 @@ PROCESS-NAME,com.tencent.wework
 DOMAIN-SUFFIX,tracker.m-team.cc
 DOMAIN-SUFFIX,tracker.rainbowisland.co
 DOMAIN-SUFFIX,tracker.ptchdbits.co
-DOMAIN,tracker.rainbowisland.co
-DOMAIN,tracker.m-team.cc
-DOMAIN,tracker.ptchdbits.co
 DOMAIN,hdfans.org
 
 #Google Play规则
@@ -63,3 +60,12 @@ IP-CIDR,114.221.149.227/32,no-resolve
 IP-CIDR,14.22.9.53/32,no-resolve
 IP-CIDR,42.81.193.250/32,no-resolve
 IP-CIDR,121.229.94.199/32,no-resolve
+
+#系统更新/应用下载（GEOSITE,CN 未收录，不在此直连会被 GEOSITE,APPLE/MICROSOFT 送去代理）
+DOMAIN-SUFFIX,updates.cdn-apple.com
+DOMAIN-SUFFIX,updates-http.cdn-apple.com
+DOMAIN-SUFFIX,swcdn.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN-SUFFIX,oscdn.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,download.windowsupdate.com

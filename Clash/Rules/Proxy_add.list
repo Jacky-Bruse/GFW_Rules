@@ -2,27 +2,14 @@
 DOMAIN-SUFFIX,ptchdbits.co
 DOMAIN-SUFFIX,kp.m-team.cc
 DOMAIN-SUFFIX,community.oneplus.com
-DOMAIN-SUFFIX,dataservice.accuweather.com
-DOMAIN-SUFFIX,accuweather.com
 DOMAIN-SUFFIX,lsposed.org
 
 #Google Play规则
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,modules-cloudflare.lsposed.org
-DOMAIN-SUFFIX,api.ipgeolocation.io
 DOMAIN-SUFFIX,ipgeolocation.io
 DOMAIN-SUFFIX,v1.mk
 DOMAIN-SUFFIX,gauss-componentotacostmanual-eu.allawnofs.com
-DOMAIN-SUFFIX,connectivitycheck.gstatic.com
-DOMAIN-SUFFIX,paly-fe.googleapis.com
-DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,googleusercontent.com
-DOMAIN-SUFFIX,gvt1.com
-DOMAIN-SUFFIX,gvt2.com
-DOMAIN-SUFFIX,gvt3.com
-DOMAIN-SUFFIX,dl.google.com
 
 #cash app
 DOMAIN-SUFFIX,cashappapi.com
@@ -56,39 +43,17 @@ DOMAIN-SUFFIX,spq.pixnoy.com
 DOMAIN-SUFFIX,instagram.fcps2-1.fna.fbcdn.net
 DOMAIN-SUFFIX,us.i.posthog.com
 DOMAIN-SUFFIX,folo.is
-DOMAIN-SUFFIX,cdn1.cdn-telegram.org
-DOMAIN-SUFFIX,cdn5.cdn-telegram.org
 DOMAIN-SUFFIX,cdn-telegram.org
-
-#Debian
-DOMAIN-KEYWORD,debian
 
 #accuweather
 DOMAIN-SUFFIX,accuweather.com
 DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,akamaitechnologies.com
 
-DOMAIN,region1.v2.argotunnel.com
-DOMAIN,region2.v2.argotunnel.com
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,cftunnel.com
-DOMAIN-SUFFIX,cloudflare.com
 
-#VSCODE
-DOMAIN-SUFFIX,update.code.visualstudio.com
-DOMAIN-SUFFIX,code.visualstudio.com
-DOMAIN-SUFFIX,go.microsoft.com
-DOMAIN-SUFFIX,marketplace.visualstudio.com
-DOMAIN-SUFFIX,gallery.vsassets.io
-DOMAIN-SUFFIX,gallerycdn.vsassets.io
-DOMAIN-SUFFIX,rink.hockeyapp.net
-DOMAIN-SUFFIX,raw.githubusercontent.com
+#VSCODE（其余域名由 GEOSITE,MICROSOFT / GITHUB 覆盖；下面两个下载域在 geosite:cn 内，需在此覆盖为代理）
 DOMAIN-SUFFIX,vsmarketplacebadges.dev
-DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,vscode.download.prss.microsoft.com
 DOMAIN-SUFFIX,download.visualstudio.microsoft.com
-DOMAIN-SUFFIX,vscode-sync.trafficmanager.net
-DOMAIN-SUFFIX,vscode-sync-insiders.trafficmanager.net
-DOMAIN-SUFFIX,vscode.dev
-DOMAIN-SUFFIX,*.vscode-unpkg.net
-DOMAIN-SUFFIX,default.exp-tas.com
