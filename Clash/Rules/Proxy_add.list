@@ -11,6 +11,25 @@ DOMAIN-SUFFIX,ipgeolocation.io
 DOMAIN-SUFFIX,v1.mk
 DOMAIN-SUFFIX,gauss-componentotacostmanual-eu.allawnofs.com
 
+#Google（Loyalsoldier 的 geosite:cn 收录了部分 Google 域名，需在 GEOSITE,CN 之前指定走代理，勿按 MetaCubeX 数据当冗余删除）
+DOMAIN-SUFFIX,connectivitycheck.gstatic.com
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+# googleapis.com 只列 cn 收录的子域，不写整个后缀，避免截走 Games 列表的 games / gameswhitelisted
+DOMAIN,clientservices.googleapis.com
+DOMAIN,crashlyticsreports-pa.googleapis.com
+DOMAIN,fontfiles.googleapis.com
+DOMAIN,fonts.googleapis.com
+DOMAIN,imasdk.googleapis.com
+DOMAIN,performanceparameters.googleapis.com
+DOMAIN,safebrowsing.googleapis.com
+DOMAIN,tac.googleapis.com
+DOMAIN,update.googleapis.com
+DOMAIN,wear.googleapis.com
+
 #cash app
 DOMAIN-SUFFIX,cashappapi.com
 DOMAIN-SUFFIX,appsflyersdk.com
